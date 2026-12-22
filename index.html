@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>ModelSwitch · Local model router</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M4 9h21l-5-5m5 5-5 5M32 27H11l5-5m-5 5 5 5M4 25v4M32 7v4"/></svg><b>ModelSwitch</b><small>Local model router</small><span class="grow"></span>
+<button class="quiet" id="history" >History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><div class="line"><h1 class="grow">Inference console</h1><button id="machine" class="quiet">Read host memory</button><button id="ollama">Sync Ollama</button></div>
+<section class="control"><label>Task<select id="task"><option>code</option><option>writing</option><option>general</option></select></label><label>Free RAM (GiB)<input type="number" id="ram" value="8"></label><label>Battery %<input type="number" id="battery" value="90"></label><label>CPU °C<input type="number" id="temp" value="54"></label><label>Favor quality<input type="range" id="quality" min="0" max="100" value="72"></label></section>
+<div class="grid"><section id="output"></section><aside><h2>Candidate models</h2><p id="source">Illustrative ratings. Adjust using your own benchmarks.</p><textarea id="models" aria-label="Models JSON"></textarea><label>Prompt<textarea id="prompt" placeholder="Only sent to your local model when you choose Generate"></textarea></label><div class="line"><button id="rank">Rank</button><button id="generate" class="quiet">Generate locally</button></div></aside></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; ModelSwitch &nbsp; · &nbsp; Up to 60 results saved on this device. Manage them in History.</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
